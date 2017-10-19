@@ -1,0 +1,4 @@
+# Download
+In this step the connection to the source’s server is carried out, allowing the download of
+the files that compose the desired dataset. The download has to ensure only needed files are downloaded, in short, not to download the same file 2 times when updating the local copy of the data and to know which files are outdated or the ones that are no longer used in the source’s datasets. For this management, the source should provide ideally with file size, file last modification date and the file’s hash but even with one of those attributes the updating process could be done.
+Download procedure depends more in the source than the dataset itself, therefore different download methods can be implemented for different sources.
