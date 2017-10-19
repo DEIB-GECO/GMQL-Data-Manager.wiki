@@ -1,4 +1,3 @@
-# GMQLImporter
 GMQLImporter is the tool we use in the GMQL project to systematically import datasets from publicly available databanks towards its integration for GMQL querying. To handle any type of data source, the process of importation has been abstracted into a general structure that can fit potentially any dataset available and import it as a GDM dataset into GMQL. GMQLImporter receives a configuration file with the needed information to perform the import. The tool uses a database where records the configuration files used when running and allows easy control of changes in the GMQL repository. 
 
 The overall process is divided in 4 main parts:
@@ -6,7 +5,7 @@ The overall process is divided in 4 main parts:
 
   GMQLImporter reads its configuration file, gets the sources and datasets that are going to be imported and it registers them into the database. This process is general for any source.
   
-2. __Download__
+2. [__Download__](https://github.com/DEIB-GECO/GMQL-Importer/wiki/Download)
 
   In this step the connection to the source’s server is carried out, allowing the download of
 the files that compose the desired dataset. The download has to ensure only needed files are downloaded, in short, not to download the same file 2 times when updating the local copy of the data and to know which files are outdated or the ones that are no longer used in the source’s datasets. For this management, the source should provide ideally with file size, file last modification date and the file’s hash but even with one of those attributes the updating process could be done.
