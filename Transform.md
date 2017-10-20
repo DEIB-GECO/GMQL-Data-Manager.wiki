@@ -10,4 +10,5 @@ Method receives the file name, the dataset where it belongs and the source of th
 
 * __transform__
 
-By receiving the source, original path, destination path, original file name and destination file name must transform the original file located in the original path into a bed file with destination name in destination path and return a boolean value indicating wether the transformation was done correctly. The FileDatabase file status management is done in the generic step of the transformation.
+By receiving the source, original path, destination path, original file name and destination file name must transform the original file located in the original path into a bed file with destination name in destination path and return a boolean value indicating wether the transformation was done correctly. The FileDatabase file status management is done in the generic step of the transformation. An example of this generic step is the [metadata replacement for ENCODE](https://github.com/DEIB-GECO/GMQL-Importer/wiki/Metadata-replacement-for-ENCODE-in-GMQLImporter), where known complex metadata names are replaced for easy to read ones.
+
