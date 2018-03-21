@@ -1,4 +1,4 @@
-The RoadmapImporter modules (i.e., RoadmapDownloader, RoadmapTransformer) are the GMQL-Importer modules used to download and transform the [Roadmap Epigenomics Project](http://www.roadmapepigenomics.org/).
+The RoadmapImporter modules (i.e., RoadmapDownloader, RoadmapTransformer) are the GMQL-Importer modules used to download and transform the [Roadmap Epigenomics Project](http://www.roadmapepigenomics.org/) data.
 
 ## Using the modules
 The RoadmapDownloader modules can be used adding the following tag in the source section of the configuration XML:
