@@ -11,7 +11,7 @@ The RoadmapTransformer modules can be used adding the following tag in the sourc
 ```
 
 ## Google API
-The RoadmapDownloader module requires the use of Google Spreadsheet API to download some metadata. Before access to the services provided by the API, the application must authenticate itself using the OAuth2 protocol. In order to do so are required:
+The RoadmapDownloader module requires the use of Google Spreadsheet API to download some metadata. Before accessing to the services provided by the API, the application must authenticate itself using the OAuth2 protocol. In order to do so, they are required:
 1. a JSON file containing the information used to authenticate the application;
 2. a directory where to store the credentials obtained after the authentication.
 
