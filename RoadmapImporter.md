@@ -14,6 +14,7 @@ The RoadmapTransformer modules can be used adding the following tag in the sourc
 The RoadmapDownloader module requires using the Google Spreadsheet API to download some metadata. Before access to the services provided by the API, the application must authenticate itself using the OAuth2 protocol. In order to do so are required:
 1. a json file containing the information used to authenticate the application;
 2. a directory where to store the credentials obtained after the authentication.
+
 The json file can be provided by using _client_secrets_path_ source parameter in the XML configuration file. 
 For example, if the json file containing the authentication information is _/home/user/GMQL-Importer/client_secrets.json_, in the source section of the configuration XML you should add the tags:
 ```XML
