@@ -11,7 +11,7 @@ The RoadmapTransformer modules can be used adding the following tag in the sourc
 ```
 
 ## Google API
-The RoadmapDownloader module requires using the Google Spreadsheet API to download some metadata. Before access to the services provided by the API, the application must authenticate itself using the OAuth2 protocol. In order to do so are required:
+The RoadmapDownloader module requires the use of Google Spreadsheet API to download some metadata. Before access to the services provided by the API, the application must authenticate itself using the OAuth2 protocol. In order to do so are required:
 1. a JSON file containing the information used to authenticate the application;
 2. a directory where to store the credentials obtained after the authentication.
 
@@ -24,7 +24,7 @@ For example, if the JSON file containing the authentication information is _/hom
 </parameter>
 ```
 It's highly raccomanded to use the [JSON file]( GMQL-Importer/client_secrets.json) provided in the project repository.
-The directory to use to store credentials can be set in the source section of the configuration XML using the _credential_directory_ parameter.
+The directory used to store credentials can be set in the source section of the configuration XML using the _credential_directory_ parameter.
 For example, if you want to use the directory _/home/user/GMQL-Importer/.credentials/sheets.googleapis.com-GMQL-importer/_ to store the directory, you have to include in the source section of the configuration XML the tags:
 ```XML
 <parameter>
@@ -32,6 +32,6 @@ For example, if you want to use the directory _/home/user/GMQL-Importer/.credent
   <value>/home/user/GMQL-Importer/.credentials/sheets.googleapis.com-GMQL-importer/</value>
 </parameter>
 ```
-If you do not specify any JSON using the _client_secrets_path_ source parameter the program will seach a file named _client_secrets.json_ in the [current working directory](https://en.wikipedia.org/wiki/Working_directory) of the program by default. If the file is not found, the authentication process fail since the API isn't able to identify the application that request access to its services.
-If you do not specify any path where store the credentials using the _credential_directory_ parameter, the program will use the [current working directory](https://en.wikipedia.org/wiki/Working_directory) of the program by default. If the specified directory does not exist, the authentication process fails. If in the current store credentials directory are already present some directory, that credentials will be used. Else a login page is automatically opened in the default browser and you have to log in using a valid Google account. Credentials expire periodically and they are automatically replaced without the need to log in again with a Google account. The credentials are stored in a file called _StoredCredential_. If you are running the program in an environment devoided of any web browser, you cud use the [credentials]( GMQL-Importer/.credentials/sheets.googleapis.com-GMQL-importer/StoredCredential) provided in the repository.
+If you do not specify any JSON using the _client_secrets_path_ source parameter the program will seach a file named _client_secrets.json_ in the [current working directory](https://en.wikipedia.org/wiki/Working_directory) of the program by default. If the file is not found, the authentication process fail since the API isn't able to identify the application that made the access request to its services.
+If you do not specify any path where store the credentials using the _credential_directory_ parameter, the program will use the [current working directory](https://en.wikipedia.org/wiki/Working_directory) of the program by default. If the specified directory does not exist, the authentication process fails. If in the specified credentials directory there are already some credentials, that credentials will be used. Else a login page is automatically opened in the default browser and you have to log in using a valid Google account. Credentials expire periodically and they are automatically replaced without the need to log in again with a Google account. The credentials are stored in a file called _StoredCredential_. If you are running the program in an environment with no web browser, you can use the [credentials]( GMQL-Importer/.credentials/sheets.googleapis.com-GMQL-importer/StoredCredential) provided in the repository.
 
