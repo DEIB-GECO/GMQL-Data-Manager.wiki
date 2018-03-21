@@ -20,7 +20,7 @@ For example, if the JSON file containing the authentication information is _/hom
 ```XML
 <parameter>
   <key>client_secrets_path</key>
-  <value>/home/mologni/GMQL-Importer/client_secrets.json</value>
+  <value>/home/user/GMQL-Importer/client_secrets.json</value>
 </parameter>
 ```
 It's highly raccomanded to use the [JSON file]( GMQL-Importer/client_secrets.json) provided in the project repository.
@@ -29,7 +29,7 @@ For example, if you want to use the directory _/home/user/GMQL-Importer/.credent
 ```XML
 <parameter>
   <key>credential_directory</key>
-  <value>/home/mologni/GMQL-Importer/.credentials/sheets.googleapis.com-GMQL-importer/</value>
+  <value>/home/user/GMQL-Importer/.credentials/sheets.googleapis.com-GMQL-importer/</value>
 </parameter>
 ```
 If you do not specify any JSON using the _client_secrets_path_ source parameter the program will seach a file named _client_secrets.json_ in the [current working directory](https://en.wikipedia.org/wiki/Working_directory) of the program by default. If the file is not found, the authentication process fail since the API isn't able to identify the application that request access to its services.
