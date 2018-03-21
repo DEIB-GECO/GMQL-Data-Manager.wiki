@@ -23,15 +23,15 @@ For example, if the JSON file containing the authentication information is _/hom
   <value>/home/user/GMQL-Importer/client_secrets.json</value>
 </parameter>
 ```
-It's highly raccomanded to use the [JSON file]( GMQL-Importer/client_secrets.json) provided in the project repository.
-The directory used to store credentials can be set in the source section of the configuration XML using the _credential_directory_ parameter.
-For example, if you want to use the directory _/home/user/GMQL-Importer/.credentials/sheets.googleapis.com-GMQL-importer/_ to store the directory, you have to include in the source section of the configuration XML the tags:
+It is highly recommended to use the [JSON file]( GMQL-Importer/client_secrets.json) provided in the project repository.
+The directory used to store credentials can be set in the source section of the XML configuration file using the _credential_directory_ parameter.
+For example, if you want to use the directory _/home/user/GMQL-Importer/.credentials/sheets.googleapis.com-GMQL-importer/_ to store the credentials, in the source section of the XML configuration file you have to include the tags:
 ```XML
 <parameter>
   <key>credential_directory</key>
   <value>/home/user/GMQL-Importer/.credentials/sheets.googleapis.com-GMQL-importer/</value>
 </parameter>
 ```
-If you do not specify any JSON using the _client_secrets_path_ source parameter the program will seach a file named _client_secrets.json_ in the [current working directory](https://en.wikipedia.org/wiki/Working_directory) of the program by default. If the file is not found, the authentication process fail since the API isn't able to identify the application that made the access request to its services.
-If you do not specify any path where store the credentials using the _credential_directory_ parameter, the program will use the [current working directory](https://en.wikipedia.org/wiki/Working_directory) of the program by default. If the specified directory does not exist, the authentication process fails. If in the specified credentials directory there are already some credentials, that credentials will be used. Else a login page is automatically opened in the default browser and you have to log in using a valid Google account. Credentials expire periodically and they are automatically replaced without the need to log in again with a Google account. The credentials are stored in a file called _StoredCredential_. If you are running the program in an environment with no web browser, you can use the [credentials]( GMQL-Importer/.credentials/sheets.googleapis.com-GMQL-importer/StoredCredential) provided in the repository.
+If you do not specify any JSON file using the _client_secrets_path_ source parameter, the program will search a file named _client_secrets.json_ in the [current working directory](https://en.wikipedia.org/wiki/Working_directory) of the program by default. If the JSON file is not found, the authentication process fails, since the Google API is not able to identify the application that makes the access request to its services.
+If you do not specify any path where to store the credentials using the _credential_directory_ parameter, the program will use the [current working directory](https://en.wikipedia.org/wiki/Working_directory) of the program by default. Conversely, if the specified directory does not exist, the authentication process fails. If in the specified credentials directory there are already some credentials, those credentials will be used. Otherwise a login page is automatically opened in the default Web browser and you have to log in using a valid Google account. Credentials expire periodically and they are automatically replaced without the need to log in again with a Google account. The credentials are stored in a file called _StoredCredential_. If you are running the program in an environment with no Web browser, you can use the [credentials]( GMQL-Importer/.credentials/sheets.googleapis.com-GMQL-importer/StoredCredential) provided in the repository.
 
