@@ -1,1 +1,1 @@
-Welcome to the **GMQLImporter** wiki!
+Welcome to the **GMQL-Data-Manager** wiki!
