@@ -1,4 +1,4 @@
-To run GMQLImporter is done by command line by invoking the following line:
+To run GMQL-Data-Manager is done by command line by invoking the following line:
 
 (Assuming the compiled Scala code is in GMQLImporter.jar)
 
@@ -12,4 +12,4 @@ If added log –n where n is the n-th past execution, the statistical summary fo
 
 If a number is not valid and will not show that specific information if so (as example: if 5 executions are already run, using log -6 will not show statistics but will tell the user that run does not exist).
 
-If added –retry GMQLImporter tries to download the failed files on the local datasets.
+If added –retry GMQL-Data-Manager tries to download the failed files on the local datasets.
