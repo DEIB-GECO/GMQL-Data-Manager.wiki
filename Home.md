@@ -1,1 +1,1 @@
-Welcome to the **GMQL-Data-Manager** wiki!
+Welcome to the [**GMQL-Data-Manager**](https://github.com/DEIB-GECO/GMQL-Data-Manager/wiki/GMQL-Data-Manager) wiki!
